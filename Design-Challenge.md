@@ -14,7 +14,7 @@ Bij het maken van de Encyclopedie gebruiken we het begrip ‘imaginaries’: de 
 
 ## Resources
 ### Design
-[Infographic]https://github.com/fdnd-agency/bijlmerimaginaries/blob/main/design/Infographic%20-%20Encyclopedie%20Mapping%20Imaginaries%20%2B%20links.pdf)  
+[Infographic](https://github.com/fdnd-agency/bijlmerimaginaries/blob/main/design/Infographic%20-%20Encyclopedie%20Mapping%20Imaginaries%20%2B%20links.pdf)  
 
 ### Content
 [Content](...) - work in progress
