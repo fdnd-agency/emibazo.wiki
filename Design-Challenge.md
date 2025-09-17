@@ -1,4 +1,6 @@
-# Encyclopedie Mapping Imaginaries Bijlmer Amsterdam-Zuidoost
+# BijlmerChronicles
+
+Opdrachtgever: Encyclopedie Mapping Imaginaries Bijlmer Amsterdam-Zuidoost
 
 ## Aanleiding
 De viering van 50 jaar Bijlmer in 2018 was de aanleiding voor dit project. Tientallen lokale initiatieven toonden de rijke geschiedenis en creatieve energie van Amsterdam Zuidoost. Het werd duidelijk dat veel waardevolle kennis verloren dreigt te gaan of onvoldoende zichtbaar is. Dit project wil deze kennis documenteren, delen én toegankelijk maken – met oog voor hoe die kennis wordt vormgegeven en verteld.
