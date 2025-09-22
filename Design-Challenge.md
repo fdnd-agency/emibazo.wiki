@@ -25,11 +25,12 @@ Bij het maken van de Encyclopedie gebruiken we het begrip ‘imaginaries’: de 
 
 **Sprint 14: Lose Your Head**  
 
-|  |  |  | 
-| :--------------- | :--------------- | :--------------- |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
+* Fatima A
+* Matthijs
+* Luuk
+
+[repository](https://github.com/fdnd-agency/bijlmerchronicles)  
+[live site](...) |
 
  
 
