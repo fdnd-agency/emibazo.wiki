@@ -29,14 +29,15 @@ Are ARIA attributes used correctly where needed and if needed? Like in the [hamb
 * Are there parts of the code that could be simplified or refactored?
 * Do you see any performance issues or unnecessary complexity?
 
-Content & Functionality
+### Content & Functionality
 
 * Is the content clear and understandable?
 * Does the website communicate its purpose effectively?
 * Are there any missing features or improvements you would recommend?
 
-Overall Feedback
+### Overall Feedback
 
 * What is the biggest strength of this project?
 * What would you prioritize improving first if this were your project?
 * Is there anything that stands out as a potential problem in the long term?
+
