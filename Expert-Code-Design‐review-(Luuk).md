@@ -56,3 +56,24 @@ Answer: There is a css truncate way, he showed me [this](https://css-tricks.com/
 * Is there anything that stands out as a potential problem in the long term? / Is the project’s file and folder structure clear and logical?
 
 Answer: "Future you or other people who will work on this will need to learn the whole map structure and component structure. And while it is great for the work environment and school this will always be hard to step into. Always find a way to first build everything in CSS and HTML and if it is absolutely needed, then use javascript. It feels like that most stuff was built with javascript first which is the wrong mindset (I think personally)"
+
+### Stefan Barac
+Stefan was all about accesibilty and it was nice to look at the whole site with him, he had such a different perspective which was great. He showed me some nice tools in figma called 'contrast report' which is something I didn't know figma could have. He also gave us some postive feedback about how our links had good names and how the logo just has the /home link which was nice hear, even gave a fist-bump! I asked some questions that weren't in the list above, these were his answers:
+
+* Does the font matter for the contrast?
+
+"Yes it always does, every font has a different ratio needed for it to be properly read. Also, never use all CAPS. This will always have problems for your readers".
+
+* In the header, are the links really needed, since it is also in the hamburger-menu and now accessibility wise the <a> tags are written twice?
+
+"Yes and no, screen reader wise, it's best to have the links on the top, and no hamburger-menu. But that is only if the links are super important, if they aren't super important and the important links are still accessible using some other way than having the hamburger-menu only is fine".
+
+Some other things he said:
+
+* "It's all about risk management"
+* "Go trough the site blindly only with your screen-reader, see what comes up"
+* "Simple code is accessible code"
+
+I also had a big question about the whole sites functionality being JavaScript depended since people will always need to end up on the map which is depended on JavaScript. He said that it's best to see all pages separate and just keep it contained in the map.
+
+Besides that, while doing a quick scroll trough of the site he noticed that the 'aanmelden' button could have higher contrast but the rest was fine. We also had an issue about text being centered, but he said that didn't matter much.
