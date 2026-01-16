@@ -73,6 +73,7 @@ Some other things he said:
 * "It's all about risk management"
 * "Go trough the site blindly only with your screen-reader, see what comes up"
 * "Simple code is accessible code"
+* "Go above 8 for buttons and text should always have a higher contrast around 19:5 to 1."
 
 I also had a big question about the whole sites functionality being JavaScript depended since people will always need to end up on the map which is depended on JavaScript. He said that it's best to see all pages separate and just keep it contained in the map.
 
