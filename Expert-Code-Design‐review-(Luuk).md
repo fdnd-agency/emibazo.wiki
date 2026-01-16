@@ -86,3 +86,5 @@ The main thing I learned from Ivana is how to look at the way I look at coding J
 useful links I got from here:
 * https://blog.robino.dev
 * https://mochajs.org
+
+Finally I asked a general question to the expert reviewers who will still in the class after school time. I asked them if the links on the top are even needed and say for some reason I must keep the menu AND the links in the header, how would I approach it? The said that JavaScript and or a shit ton of container queries must be used in CSS so the easiest answer would always be to just have the hamburger-menu. The said that, If I decide to keep the menu that I will need to put 'menu' text beside the button so people no it is a menu.
