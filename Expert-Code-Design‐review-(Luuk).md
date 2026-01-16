@@ -53,6 +53,6 @@ During his first test and scroll trough of the site, he noticed that the searchb
 
 Answer: There is a css truncate way, he showed me [this](https://css-tricks.com/snippets/css/truncate-string-with-ellipsis/) article. I didn't know that this was possible in css too, and because of that, I never searched it up so it was great of him showing me there was a CSS way too.
 
-* Is there anything that stands out as a potential problem in the long term?
+* Is there anything that stands out as a potential problem in the long term? / Is the project’s file and folder structure clear and logical?
 
 Answer: "Future you or other people who will work on this will need to learn the whole map structure and component structure. And while it is great for the work environment and school this will always be hard to step into. Always find a way to first build everything in CSS and HTML and if it is absolutely needed, then use javascript. It feels like that most stuff was built with javascript first which is the wrong mindset (I think personally)"
