@@ -77,3 +77,11 @@ Some other things he said:
 I also had a big question about the whole sites functionality being JavaScript depended since people will always need to end up on the map which is depended on JavaScript. He said that it's best to see all pages separate and just keep it contained in the map.
 
 Besides that, while doing a quick scroll trough of the site he noticed that the 'aanmelden' button could have higher contrast but the rest was fine. We also had an issue about text being centered, but he said that didn't matter much.
+
+### Ivana Setiawan
+
+The main thing I learned from Ivana is how to look at the way I look at coding JavaScript. She showed me JSdoc and told me to write code in small chuncks. Another thing was to look at how the site could be bilingual. In svelte there is way that she showed me which I will have to do some research about.
+
+useful links I got from here:
+* https://blog.robino.dev
+* https://mochajs.org
