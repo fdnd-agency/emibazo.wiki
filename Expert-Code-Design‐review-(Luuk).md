@@ -47,7 +47,7 @@ Since it is quite a big question list, I (Luuk) asked different questions depend
 
 ### Adrian Holovaty
 
-During his first test and scroll trough of the site, he noticed that the searchbar isn't currently working, and some pages weren't worked out yet. There were no <a> tags on the images yet and the map of the bottom of the site, wasn't linked yet too. I showed my hamburger-menu asking him for a review and code refactor if he taught it was needed, and he noticed my animation first. He talked about the fact that, "while the animation itself is great, the problem isn't that it's great, it's that the animation is finished while the other pages aren't". Sadly we didn't have the time to go about the refactor itself, but I learned a lot from talking with him. These are some other questions that were answered:
+During his first test and scroll trough of the site, he noticed that the searchbar isn't currently working and some pages weren't worked out yet. There were no <a> tags on the images yet, and the map of the bottom of the site wasn't linked yet too. I showed my hamburger-menu asking him for a review and code refactor if he taught it was needed, and he noticed my animation first. He talked about the fact that, "while the animation itself is great, the problem isn't that it's great, it's that the animation is finished while the other pages aren't". Sadly we didn't have the time to go about the refactor itself, but I learned a lot from talking with him. These are some other questions that were answered:
 
 * How would you resolve the title described in issue [#138](https://github.com/fdnd-agency/bijlmerchronicles/issues/138)?
 
