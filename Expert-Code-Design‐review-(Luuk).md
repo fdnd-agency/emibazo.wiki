@@ -47,8 +47,12 @@ Since it is quite a big question list, I (Luuk) asked different questions depend
 
 ### Adrian Holovaty
 
-During his first test and scroll trough of the site, he noticed that the searchbar isn't currently working, and some pages weren't worked out yet. There were no <a> tags on the images yet and the map of the bottom of the site, wasn't linked yet too. I showed my hamburger-menu asking him for a review and code refactor if he taught it was needed, and he noticed my animation first. He talked about the fact that, while the animation itself is great, the problem isn't that it's great, it's that the animation is finished while the other pages aren't. Sadly we didn't have the time to go about the refactor itself, but I learned a lot from talking with him. These are some other questions that were answered:
+During his first test and scroll trough of the site, he noticed that the searchbar isn't currently working, and some pages weren't worked out yet. There were no <a> tags on the images yet and the map of the bottom of the site, wasn't linked yet too. I showed my hamburger-menu asking him for a review and code refactor if he taught it was needed, and he noticed my animation first. He talked about the fact that, "while the animation itself is great, the problem isn't that it's great, it's that the animation is finished while the other pages aren't". Sadly we didn't have the time to go about the refactor itself, but I learned a lot from talking with him. These are some other questions that were answered:
 
 * How would you resolve the title described in issue [#138](https://github.com/fdnd-agency/bijlmerchronicles/issues/138)?
 
-Answer: There is a css truncate way, he showed me [this](https://css-tricks.com/snippets/css/truncate-string-with-ellipsis/) article. I dind't know that this was possible in css too, and because of that, I never searched it up so it was great of him showing me there was a CSS way too.
+Answer: There is a css truncate way, he showed me [this](https://css-tricks.com/snippets/css/truncate-string-with-ellipsis/) article. I didn't know that this was possible in css too, and because of that, I never searched it up so it was great of him showing me there was a CSS way too.
+
+* Is there anything that stands out as a potential problem in the long term?
+
+Answer: "Future you or other people who will work on this will need to learn the whole map structure and component structure. And while it is great for the work environment and school this will always be hard to step into. Always find a way to first build everything in CSS and HTML and if it is absolutely needed, then use javascript. It feels like that most stuff was built with javascript first which is the wrong mindset (I think personally)"
