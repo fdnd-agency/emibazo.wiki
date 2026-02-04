@@ -24,3 +24,6 @@ Als gebruiker wil ik kunnen aanmelden, inloggen en mijn opgeslagen lemma's kunne
 - Als gebruiker wil ik kunnen aanmelden zodat ik een account kan aanmaken.
 - Als gebruiker wil ik kunnen inloggen zodat lemma's favoriet kan maken.
 - Als gebruiker wil ik lemma's kunnen opslaan zodat ik niet steeds opnieuw hoef te zoeken.
+
+## Refactoring design
+(als de opdracht gever dit wilt)
