@@ -1,27 +1,21 @@
-# Epic
+# Epics
 
 ## Security
-As a user I want to protect my data from other people that want to steal my data so my data is safe.
+As a user I want to protect my data from other people that want to steal my data so my data is safe. [#150](https://github.com/fdnd-agency/bijlmerchronicles/issues/150)
 
-User story
-
-As a user I want to browse the map in a safe website so that I don't get hacked.
+#### User story
+As a user I want to browse the map in a safe website so that I don't get hacked. [#153](https://github.com/fdnd-agency/bijlmerchronicles/issues/153)
 
 ## Search- and filter function
-As a user I want to search and filter through different lemma's so I can go faster to the location I want.
+As a user I want to search and filter through different lemma's so I can go faster to the location I want. [#151](https://github.com/fdnd-agency/bijlmerchronicles/issues/151)
 
-User story
-
-As a user I want to search through different lemma's so I can get a specific location I want.
-
-User story
-
-As a user I want to filter through different lemma's so I can see the most popular location.
+#### User story's
+- As a user I want to search through different lemma's so I can get a specific location I want. [#154](https://github.com/fdnd-agency/bijlmerchronicles/issues/154)
+- As a user I want to filter through different lemma's so I can see the most popular location. [#155](https://github.com/fdnd-agency/bijlmerchronicles/issues/155)
 
 ## Admin
-As a admin I want to upload different function to the database so you don't need to do manually. 
+As a admin I want to upload different function to the database so you don't need to do manually. [#152](https://github.com/fdnd-agency/bijlmerchronicles/issues/152)
 
 
-User story
-
-As a admin I want to upload people's data to the database so I won't have to do it in the database.
+#### User story
+As a admin I want to upload people's data to the database so I won't have to do it in the database. [#156](https://github.com/fdnd-agency/bijlmerchronicles/issues/156)
