@@ -5,7 +5,7 @@ As a user I want to protect my data from other people that want to steal my data
 User story
 As a user I want to browse the map in a safe website so that I don't get hacked.
 
-# Search- and filter function
+## Search- and filter function
 As a user I want to search and filter through different lemma's so I can go faster to the location I want.
 
 User story
