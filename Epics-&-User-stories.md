@@ -1,6 +1,12 @@
 ## Security
 As a user I want to protect my data from other people that want to steal my data so my data is safe. [#150](https://github.com/fdnd-agency/bijlmerchronicles/issues/150)
 
+### User story
+As a user I want my password protected from unknown sources so i won't get hacked.
+
+### User story
+As the system I want to protect the admin role from other sources or hackers because only stakeholders get admin.
+
 #### User story
 As a user I want to browse the map in a safe website so that I don't get hacked. [#153](https://github.com/fdnd-agency/bijlmerchronicles/issues/153)
 
