@@ -17,7 +17,7 @@ As a admin I want to upload different function to the database so you don't need
 #### User story
 As a admin I want to upload people's data to the database so I won't have to do it in the database. [#156](https://github.com/fdnd-agency/bijlmerchronicles/issues/156)
 
-## User login and safe
+## User login and save
 Als gebruiker wil ik kunnen aanmelden, inloggen en mijn opgeslagen lemma's kunnen bekijken, zodat ik niet steeds opnieuw hoef te zoeken
 
 #### User stories
