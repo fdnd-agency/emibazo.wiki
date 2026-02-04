@@ -2,7 +2,7 @@
 Wie willen we in Sprint 19 vooral helpen: gebruikers
 Welke probleem gaan we oplossen deze sprint is:
 - redesign van de website, 
--inlog met aanmeld process
+- inlog met aanmeld process
 - map refactoren.
 
 ### Sprintdoel
