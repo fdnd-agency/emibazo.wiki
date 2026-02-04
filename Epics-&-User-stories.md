@@ -1,5 +1,3 @@
-# Epics
-
 ## Security
 As a user I want to protect my data from other people that want to steal my data so my data is safe. [#150](https://github.com/fdnd-agency/bijlmerchronicles/issues/150)
 
