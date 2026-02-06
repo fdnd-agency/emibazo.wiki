@@ -1,4 +1,4 @@
-# Een overzicht van alle stand-ups die Alun en Anouk doen dit project.
+#### Een overzicht van alle stand-ups die Alun en Anouk doen dit project. Clarice en Nayome houden hun eigen documentatie van de [stand-ups](https://github.com/Nayomekaia/scrum-masters/wiki/Bijlmerchronicles) bij.
 
 ## 19.0 Woensdag 4-2-2026
 **Vragen**
@@ -19,3 +19,14 @@
 - Alun heeft ook onderzoek gedaan naar svetle 
 - Vandaag gaan we de user stories onderverdelen in kleinere taken en inplannen in de Roadmap
 - Over onze vragen over de database en contact met de opdrachtgever moeten we bij de docenten zijn
+
+## 19.0 Vrijdag 6-2-2026
+**Gister**
+- We hebben gister issues uit de user stories gemaakt, 
+- Deze issues ingepland voor sprint 19/20 en het projectboard (Roadmap geordend)
+- We hebben gister ook Prettier, Eslint en een CI pipeline gemaakt en toegepast
+
+**Vandaag**
+- Vandaag gaan we de error uit de pipeline halen 
+- Wachten tot we antwoord krijgen van de opdrachtgever zodat we een briefing in kunnen plannen
+- De project inrichting bespreken met een docent
