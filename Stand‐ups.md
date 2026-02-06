@@ -1,4 +1,4 @@
-#### Een overzicht van alle stand-ups die Alun en Anouk doen dit project. Clarice en Nayome houden hun eigen documentatie van de [stand-ups](https://github.com/Nayomekaia/scrum-masters/wiki/Bijlmerchronicles) bij.
+**Een overzicht van alle stand-ups die Alun en Anouk doen dit project. Clarice en Nayome houden hun eigen documentatie van de [stand-ups](https://github.com/Nayomekaia/scrum-masters/wiki/Bijlmerchronicles) bij.**
 
 ## 19.0 Woensdag 4-2-2026
 **Vragen**
