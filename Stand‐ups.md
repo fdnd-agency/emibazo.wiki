@@ -31,7 +31,7 @@
 - Wachten tot we antwoord krijgen van de opdrachtgever zodat we een briefing in kunnen plannen
 - De project inrichting bespreken met een docent
 
-## 19.0 Woensdag 11-2-2026
+## 19.1 Woensdag 11-2-2026
 **Alun:**
 - Samen de database afbeeldingen gedaan, config.files en hier de errors uit gehaald
 - Vandaag verder met het minimizen van de js en dataabase tabellen toevoegen
