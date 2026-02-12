@@ -39,3 +39,11 @@
 **Anouk:**
 - Samen de database afbeeldingen gedaan, CSS challenge 
 - De hover op de teamcards verbeteren
+
+## 19.1 Donderdag 12-2-2026
+****Alun:****
+- Database tabellen toegevoegd 
+- Vandaag errors oplossen in eslint
+
+****Anouk:**** 
+- Gister de team cards refactoren en daar vandaag ook weer mee verder (probleem bleek groter dan gedacht)
