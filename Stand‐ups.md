@@ -47,3 +47,12 @@
 
 ****Anouk:**** 
 - Gister de team cards refactoren en daar vandaag ook weer mee verder (probleem bleek groter dan gedacht)
+
+## 19.1 Woensdag 18-2-2026
+**Alun:**
+- Gister de briefing gehad met Nuria gehad, de debriefing gemaakt en opgestuurd voor feedback
+- Vandaag issues maken aan de hand van de briefing
+
+**Anouk:**
+- Gister de briefing gehad met Nuria gehad, de debriefing gemaakt en opgestuurd voor feedback
+- Vandaag verder met het design maken, het Zuidoost city logo in het design verwerken
