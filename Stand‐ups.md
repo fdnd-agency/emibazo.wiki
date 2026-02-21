@@ -56,3 +56,22 @@
 **Anouk:**
 - Gister de briefing gehad met Nuria gehad, de debriefing gemaakt en opgestuurd voor feedback
 - Vandaag verder met het design maken, het Zuidoost city logo in het design verwerken
+
+## 19.1 Donderdag 19-2-2026
+**Alun:**
+- Gister issues aangemaakt aan de hand van de briefing met de opdrachtgever
+- Vandaag het projectboard organiseren en de issues onderverdelen en de retrospect
+
+**Anouk:**
+- Gister in figma designs gemaakt aan de hand van de briefing
+- Vandaag verder met designen, dynamisch kleurenpallet maken in CSS en de retrospect
+
+## 19.1 Vrijdag 20-2-2026
+**Alun:**
+- Gister het project board opgeschoont
+- Vandaag mentoren en design maken van de admin pagina
+
+**Anouk:**
+- Gister het dynamische color palet gemaakt, en namen van de variabelen overal aangepast, verder gegaan met design en user stories en issues geschreven
+- Vandaag de agenda pagina designen en de laatste dingen afronden in figma en in het projectboard
+
