@@ -75,3 +75,7 @@
 - Gister het dynamische color palet gemaakt, en namen van de variabelen overal aangepast, verder gegaan met design en user stories en issues geschreven
 - Vandaag de agenda pagina designen en de laatste dingen afronden in figma en in het projectboard
 
+## 19.1 dinsdag 03-3-2026
+**Alun:**
+- Gister admin dashboard design gemaakt
+- Vandaag admin dashboard design gemaakt
