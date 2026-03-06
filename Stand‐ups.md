@@ -79,3 +79,17 @@
 **Alun:**
 - Gister admin dashboard design gemaakt
 - Vandaag admin dashboard design gemaakt
+
+## 19.1 woensdag 04-3-2026
+**Alun:**
+- Gister admin dashboard design persoon in code gemaakt
+- Vandaag admin dashboard design comments gemaakt
+
+## 19.1 donderdag 05-3-2026
+**Alun:**
+- Gister admin dashboard design comments gemaakt
+- Vandaag aanmelden design gemaakt
+## 19.1 vrijdag 06-3-2026
+**Alun:**
+- Gister aanmelden design gemaakt
+- Vandaag aanmelden coderen.
