@@ -93,3 +93,13 @@
 **Alun:**
 - Gister aanmelden design gemaakt
 - Vandaag aanmelden coderen.
+
+## 19.1 dinsdag 10-3-2026
+**Alun:**
+- Gister login pagina code
+- Vandaag login session gemaakt
+
+## 19.1 woensdag 11-3-2026
+**Alun:**
+- Gister login session gemaakt
+- Vandaag admin lemma maken.
