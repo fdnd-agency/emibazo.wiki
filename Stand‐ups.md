@@ -75,31 +75,65 @@
 - Gister het dynamische color palet gemaakt, en namen van de variabelen overal aangepast, verder gegaan met design en user stories en issues geschreven
 - Vandaag de agenda pagina designen en de laatste dingen afronden in figma en in het projectboard
 
-## 19.1 dinsdag 03-3-2026
+## 19.2 dinsdag 03-3-2026
 **Alun:**
 - Gister admin dashboard design gemaakt
 - Vandaag admin dashboard design gemaakt
 
-## 19.1 woensdag 04-3-2026
+## 19.2 woensdag 04-3-2026
 **Alun:**
 - Gister admin dashboard design persoon in code gemaakt
 - Vandaag admin dashboard design comments gemaakt
 
-## 19.1 donderdag 05-3-2026
+## 19.2 donderdag 05-3-2026
 **Alun:**
 - Gister admin dashboard design comments gemaakt
 - Vandaag aanmelden design gemaakt
-## 19.1 vrijdag 06-3-2026
+## 19.2 vrijdag 06-3-2026
 **Alun:**
 - Gister aanmelden design gemaakt
 - Vandaag aanmelden coderen.
 
-## 19.1 dinsdag 10-3-2026
+## 19.2 dinsdag 10-3-2026
 **Alun:**
 - Gister login pagina code
 - Vandaag login session gemaakt
 
-## 19.1 woensdag 11-3-2026
+## 19.2 woensdag 11-3-2026
 **Alun:**
 - Gister login session gemaakt
 - Vandaag admin lemma maken.
+
+## 19.2 donderdag 12-3-2026
+**Alun:**
+- Ziek
+
+## 19.2 vrijdag 13-3-2026
+**Alun:**
+- Ziek
+
+## 19.2 vrijdag 13-3-2026
+**Alun:**
+- Ziek
+
+## 19.2 maandag 16-3-2026
+**Alun:**
+- afspraak
+
+## 19.2 dinsdag 17-3-2026
+**Alun:**
+- Vandaag admin lemma maken.
+
+
+## 19.2 woensdag 18-3-2026
+**Alun:**
+- gisteren admin lemma pagina
+- Vandaag admin lemma maken.
+
+**Rick:**
+- Gisteren aan zijn eigen project
+- lemma refactoren
+
+**Johan:**
+- Gisteren svlete documentatie gelezen
+-Kaart refactoren 
