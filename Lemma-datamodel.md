@@ -1,8 +1,7 @@
 ## Flat Lemmas Table
 
 * algemene informatie
-* hoofdcurators
-* co-curators
+* curators
 * timepoints
   * algemene informatie
   * hard factors
@@ -31,16 +30,16 @@ updated_at | datetime | Laatste wijzigingsdatum
 
 Field | Type | Function
 -- | -- | --
-main_curator | group | Gegevens van de hoofdcurator
-co_curators | repeater | Lijst van co-curatoren
+curators | repeater | Lijst van curatoren
 
-#### Subfields: main_curator en co_curators
+#### Subfields: curators
 
 Field | Type | Function
 -- | -- | --
 name | string | Naam van de curator
 organisation | string | Organisatie of rol
 email | string | Contactadres, indien nodig
+is_main_curator | boolean | Geeft aan of deze curator de hoofdcurator is
 
 ### Timepoints
 
