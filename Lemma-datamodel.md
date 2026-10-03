@@ -1,11 +1,10 @@
-## Flat Lemma Table
+## Flat Lemmas Table
 
-lemma
 * algemene informatie
 * hoofdcurators
 * co-curators
 * timepoints
-  * algemene beschrijving
+  * algemene informatie
   * hard factors
   * soft factors
   * audiences
