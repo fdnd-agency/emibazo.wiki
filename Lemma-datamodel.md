@@ -1,17 +1,17 @@
 ## Flat Lemma Table
 
 lemma
-├── algemene informatie
-├── hoofdcurator
-├── co-curators[]
-└── timepoints[]
-    ├── algemene beschrijving
-    ├── hard_factors[]
-    ├── soft_factors[]
-    ├── audiences[]
-    ├── changes[]
-    ├── connections[]
-    └── organisations_projects[]
+* algemene informatie
+* hoofdcurator []
+* co-curators[]
+* timepoints[]
+> * algemene beschrijving
+> * hard_factors[]
+> * soft_factors[]
+> * audiences[]
+> * changes[]
+> * connections[]
+> * organisations_projects[]
 
 ### Lemmas general fields
 
