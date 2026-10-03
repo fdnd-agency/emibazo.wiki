@@ -5,13 +5,13 @@ lemma
 * hoofdcurator []
 * co-curators[]
 * timepoints[]
-> * algemene beschrijving
-> * hard_factors[]
-> * soft_factors[]
-> * audiences[]
-> * changes[]
-> * connections[]
-> * organisations_projects[]
+  * algemene beschrijving
+  * hard_factors[]
+  * soft_factors[]
+  * audiences[]
+  * changes[]
+  * connections[]
+  * organisations_projects[]
 
 ### Lemmas general fields
 
