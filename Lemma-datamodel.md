@@ -2,16 +2,16 @@
 
 lemma
 * algemene informatie
-* hoofdcurator []
-* co-curators[]
-* timepoints[]
+* hoofdcurators
+* co-curators
+* timepoints
   * algemene beschrijving
-  * hard_factors[]
-  * soft_factors[]
-  * audiences[]
-  * changes[]
-  * connections[]
-  * organisations_projects[]
+  * hard factors
+  * soft factors
+  * audiences
+  * changes
+  * connections
+  * organisations projects
 
 ### Lemmas general fields
 
